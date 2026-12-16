@@ -57,6 +57,26 @@ A static website built with HTML and Nginx is packaged into a Docker image. Jenk
 8. The website is accessible through the application server's public HTTP endpoint.
 
 **Note:** The Jenkins job was triggered manually using Build Now. A GitHub webhook for automatic push-triggered builds has not been configured.
+## Project Screenshots
+
+### 1. AWS EC2 – Two Server Architecture
+![AWS EC2 Instances](screenshots/aws-two-servers.png)
+
+### 2. Jenkins – Successful Build
+![Jenkins Successful Build](screenshots/jenkins-build.png)
+
+### 3. Docker Hub – Image Repository
+![Docker Hub Image](screenshots/dockerhub-image.png)
+
+### 4. Application Server – Running Container
+![Application Server Container](screenshots/app-server-container.png)
+
+### 5. Live Website – AWS Deployment
+![Live Website](screenshots/live-server.png)
+
+### 6. Jenkins – Successful Deployment
+![Jenkins Deployment Success](screenshots/jenkins-deployment.png)
+
 
 ## Two-Server Architecture
 
